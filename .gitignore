@@ -158,3 +158,4 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 >>>>>>> 97a0a70b92fbc79f00e1b9276894722012e1da08
+node_modules
